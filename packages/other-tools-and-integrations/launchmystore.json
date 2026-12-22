@@ -1,0 +1,22 @@
+{
+  "type": "mcp-server",
+  "name": "LaunchMyStore",
+  "packageName": "@toolsdk-remote/launchmystore",
+  "description": "Official hosted MCP server for LaunchMyStore, a hosted ecommerce platform. Lets an agent work on a merchant's own store: products, orders, customers, themes and analytics. Requires a LaunchMyStore store (7-day free trial, then a paid plan); sign in with OAuth.",
+  "url": "https://launchmystore.io/ai",
+  "readme": "https://docs.launchmystore.io/mcp/overview",
+  "runtime": "node",
+  "logo": "https://app.launchmystore.io/lms-mark-square.png",
+  "author": "LaunchMyStore",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.launchmystore.io/mcp",
+      "auth": {
+        "type": "oauth2",
+        "scopes": ["mcp"]
+      }
+    }
+  ]
+}
